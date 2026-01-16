@@ -1,0 +1,2 @@
+0 2 * * * /home/ec2-user/backup_monitor.sh
+

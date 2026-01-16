@@ -1,0 +1,4 @@
+IAM Role: Temporary access to AWS resources
+Security Group: Instance-level firewall
+NACL: Subnet-level traffic control
+
