@@ -14,7 +14,7 @@ It uses Bash scripting, cron scheduling, AWS security best practices, and Jenkin
 ## Skills Demonstrated
 Bash scripting, Linux automation, AWS security, Jenkins
 
-#You Can Connect With me
+#You Can Connect With Me
 
 👤 LinkedIn
 
