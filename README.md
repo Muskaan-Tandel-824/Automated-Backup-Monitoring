@@ -2,7 +2,7 @@
 
 ## Project Summary
 This project automates server backups and monitors disk usage to prevent data loss and disk overflow.
-It uses Bash scripting, cron scheduling, AWS security best practices, and Jenkins automation.
+It uses Bash scripting, cron scheduling, AWS security best practices.
 
 ## Features
 - Automated backups
